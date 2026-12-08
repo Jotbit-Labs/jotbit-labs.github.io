@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.6f58390e.bin",
+      "hash": "6f58390e",
+      "size": 116,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.bin.4c67b2bf.json",
+      "hash": "4c67b2bf",
+      "size": 158,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.7b52cab3.json",
+      "hash": "7b52cab3",
+      "size": 91,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.1f050a94",
+      "hash": "1f050a94",
+      "size": 1389507,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.77de637b.otf",
+      "hash": "77de637b",
+      "size": 5532,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "favicon.png",
+      "hash": "c299471f",
+      "size": 1395,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "05648c7d",
+      "size": 15350,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "36c8f020",
+      "size": 8047,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "19aca7af",
+      "size": 12458,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "3a4eff94",
+      "size": 5388,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "9cc7a5ff",
+      "size": 9498,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "207ddacb",
+      "size": 4239,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.0b252206.js",
+      "hash": "0b252206",
+      "size": 2986005,
+      "urlHashed": true
+    },
+    {
+      "url": "main.dart.dbe31391.mjs",
+      "hash": "dbe31391",
+      "size": 31846,
+      "urlHashed": true
+    },
+    {
+      "url": "main.dart.de6a131f.wasm",
+      "hash": "de6a131f",
+      "size": 2511096,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "6a659bf6",
+      "size": 937,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "9a159001",
+      "size": 92,
+      "urlHashed": false
+    }
+  ]
+}

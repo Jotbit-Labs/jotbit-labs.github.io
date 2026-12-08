@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Only this site's own files may load (no scripts run on this page). Inline style
+       attributes are allowed for the board illustration. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <title>Jotbit: Jot down tasks, organize priorities, and track habits.</title>
-  <meta name="description" content="Jotbit puts a week planner, a to-do list and a habit tracker on one simple board. Plan your day in 30 minute slots. Download Jotbit for Mac.">
+  <meta name="description" content="Jotbit puts a week planner, a to-do list and a habit tracker on one simple board. Try it in your browser or download Jotbit for Mac.">
   <link rel="canonical" href="https://jotbit-labs.github.io/">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#f0f2f5" media="(prefers-color-scheme: light)">
@@ -13,9 +16,9 @@
   <meta name="apple-mobile-web-app-title" content="Jotbit">
 
   <!-- Icons: SVG for browsers, PNG for Google results, Apple icon for home screens. -->
-  <link rel="icon" href="assets/jotbit-logo.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/jotbit-favicon-48.png" type="image/png" sizes="48x48">
-  <link rel="apple-touch-icon" href="assets/jotbit-apple-touch-icon.png">
+  <link rel="icon" href="/download/assets/jotbit-logo.svg" type="image/svg+xml">
+  <link rel="icon" href="/download/assets/jotbit-favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="/download/assets/jotbit-apple-touch-icon.png">
 
   <!-- Link previews (WhatsApp, LinkedIn, Slack, X, Facebook). -->
   <meta property="og:type" content="website">
@@ -23,7 +26,7 @@
   <meta property="og:title" content="Jotbit: Jot down tasks, organize priorities, and track habits.">
   <meta property="og:description" content="A week planner, a to-do list and a habit tracker on one simple board.">
   <meta property="og:url" content="https://jotbit-labs.github.io/">
-  <meta property="og:image" content="https://jotbit-labs.github.io/assets/jotbit-social-card.png">
+  <meta property="og:image" content="https://jotbit-labs.github.io/download/assets/jotbit-social-card.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Jotbit logo and slogan next to the Jotbit board">
@@ -47,37 +50,42 @@
         "@id": "https://jotbit-labs.github.io/#organization",
         "name": "Jotbit Labs",
         "url": "https://jotbit-labs.github.io/",
-        "logo": "https://jotbit-labs.github.io/assets/jotbit-logo-512.png",
+        "logo": "https://jotbit-labs.github.io/download/assets/jotbit-logo-512.png",
         "sameAs": ["https://github.com/Jotbit-Labs"]
       }
     ]
   }
   </script>
 
-  <link rel="stylesheet" href="assets/jotbit.css">
+  <link rel="stylesheet" href="/download/assets/jotbit.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="./" aria-label="Jotbit home">
-      <img src="assets/jotbit-logo.svg" alt="Jotbit logo" width="32" height="32">
+    <a class="brand" href="/" aria-label="Jotbit home">
+      <img src="/download/assets/jotbit-logo.svg" alt="Jotbit logo" width="32" height="32">
       <span>Jotbit</span>
     </a>
     <nav>
-      <a href="#download">Download</a>
+      <a href="/board/">Open in browser</a>
+      <a href="/download/">Download</a>
       <a href="#features">Features</a>
       <a href="https://github.com/Jotbit-Labs">GitHub</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero hero-home">
       <div class="hero-text">
         <h1><span class="hero-name">Jotbit:</span> Jot down tasks, organize priorities, and track habits.</h1>
         <p class="lead">
           Jotbit puts your week planner, to-do list and habit tracker on one simple board.
           Plan in 30 minute slots, pin it to your desktop and watch your life tree grow.
         </p>
-        <a class="btn btn-primary" href="#download">Get Jotbit</a>
+        <!-- The two ways in. -->
+        <div class="choices">
+          <a class="btn btn-primary" href="/board/">Try Jotbit in your browser<small>Nothing to install</small></a>
+          <a class="btn" href="/download/">Download Jotbit<small>For Mac, more devices coming soon</small></a>
+        </div>
       </div>
 
       <!-- Illustration of the board: planner, habit tracker, to-do list. -->
@@ -104,37 +112,6 @@
           <div class="todo-item"><em></em><span></span></div>
           <div class="todo-item"><em class="tick"></em><span class="struck"></span></div>
         </div>
-      </div>
-    </section>
-
-    <section id="download" class="downloads">
-      <h2>Download Jotbit</h2>
-      <p class="section-lead">Pick your device. Platforms marked "Coming soon" are on the way.</p>
-      <div class="download-grid">
-        <article class="dl-card" data-platform="mac">
-          <h3>Mac</h3>
-          <p class="dl-note">macOS 12 or later</p>
-          <p class="dl-hint" hidden>Recommended for this device</p>
-          <a class="btn" data-download aria-disabled="true">Coming soon</a>
-        </article>
-        <article class="dl-card" data-platform="windows">
-          <h3>Windows</h3>
-          <p class="dl-note">Windows 10 or later</p>
-          <p class="dl-hint" hidden>Recommended for this device</p>
-          <a class="btn" data-download aria-disabled="true">Coming soon</a>
-        </article>
-        <article class="dl-card" data-platform="android">
-          <h3>Android</h3>
-          <p class="dl-note">Google Play</p>
-          <p class="dl-hint" hidden>Recommended for this device</p>
-          <a class="btn" data-download aria-disabled="true">Coming soon</a>
-        </article>
-        <article class="dl-card" data-platform="ios">
-          <h3>iPhone and iPad</h3>
-          <p class="dl-note">App Store</p>
-          <p class="dl-hint" hidden>Recommended for this device</p>
-          <a class="btn" data-download aria-disabled="true">Coming soon</a>
-        </article>
       </div>
     </section>
 
@@ -174,6 +151,5 @@
     <p><a href="https://github.com/Jotbit-Labs">github.com/Jotbit-Labs</a></p>
   </footer>
 
-  <script src="assets/jotbit.js" defer></script>
 </body>
 </html>

@@ -2,32 +2,50 @@
 
 The Jotbit website: https://jotbit-labs.github.io
 
-Plain HTML, CSS and a little JavaScript. No build step, no external requests, no cookies or tracking.
+| Address | What |
+|---|---|
+| `/` | Home page: the slogan, the board picture, two buttons (try in the browser, download) and the features. Plain HTML and CSS, no scripts. |
+| `/board/` | The Jotbit board in your browser (Flutter web build). Your board is saved in your browser. |
+| `/download/` | Download page: plain HTML, CSS and a little JavaScript. No build step, no external requests, no cookies or tracking. |
+| `/demo/` | Old address of the browser version; forwards to `/board/`. |
 
 ## Files
 
 ```
-index.html                          the page (title, description, link previews, structured data)
-assets/jotbit.css                   styles (light and dark follow the visitor's system)
-assets/jotbit.js                    download buttons and device detection
-assets/jotbit-logo.svg              logo and browser favicon
-assets/jotbit-favicon-48.png        favicon for search results
-assets/jotbit-apple-touch-icon.png  home screen icon (180 x 180)
-assets/jotbit-logo-512.png          logo for search engines
-assets/jotbit-social-card.png       link preview image (1200 x 630)
-robots.txt, sitemap.xml             for search engines
-.nojekyll                           serve files as they are (no Jekyll processing)
+index.html                                        home page (uses download/assets/)
+board/                                            the browser version (output of the Flutter web build;
+                                                  board/index.html also carries the title, description,
+                                                  link previews and structured data)
+download/index.html                               download page
+download/assets/jotbit.css                        styles (light and dark follow the visitor's system)
+download/assets/jotbit.js                         download buttons and device detection
+download/assets/jotbit-logo.svg                   logo and browser favicon
+download/assets/jotbit-favicon-48.png             favicon for search results
+download/assets/jotbit-apple-touch-icon.png       home screen icon (180 x 180)
+download/assets/jotbit-logo-512.png               logo for search engines
+download/assets/jotbit-social-card.png            link preview image (1200 x 630)
+demo/index.html                                   forwards old /demo/ links to /board/
+404.html                                          page for missing addresses
+robots.txt, sitemap.xml                           for search engines
+.nojekyll                                         serve files as they are (no Jekyll processing)
 ```
+
+## Updating the browser version
+
+Build the web app with `--base-href /board/` and replace the `board/` folder with the build output, leaving out
+`canvaskit/`, `*.map`, `*.symbols` and `.last_build_id`. Nothing outside `board/` changes. Check that the new
+`board/index.html` still has the public head (title, description, canonical, link previews, structured data) and
+`<base href="/board/">`.
 
 ## Turning on a download
 
-Edit the `DOWNLOADS` block at the top of `assets/jotbit.js`: set `available: true` and fill in `url`.
+Edit the `DOWNLOADS` block at the top of `download/assets/jotbit.js`: set `available: true` and fill in `url`.
 Until then the button shows "Coming soon".
 
 | Platform | URL |
 |---|---|
-| Mac | `https://github.com/Jotbit-Labs/jotbit-mac/releases/latest/download/Jotbit.dmg` (needs a release with that file) |
-| Windows | release asset, once `jotbit-windows` exists |
+| Mac | `https://github.com/Jotbit-Labs/jotbit-labs.github.io/releases/latest/download/Jotbit.dmg` (a release of this repository with that file) |
+| Windows | the download's release URL |
 | Android | `https://play.google.com/store/apps/details?id=<application id>` |
 | iPhone and iPad | `https://apps.apple.com/app/id<numeric app id>` |
 
@@ -37,28 +55,22 @@ The visitor's device is detected and its card is highlighted.
 
 ```bash
 python3 -m http.server 8000
-# open http://localhost:8000
+# open http://localhost:8000 (home), /board/ (the board) and /download/
 ```
 
 ## Publish
 
-Push to the `main` branch of `Jotbit-Labs/jotbit-labs.github.io`, then in the repo settings under
-Pages choose "Deploy from a branch", branch `main`, folder `/ (root)`.
+Push to the `main` branch of `Jotbit-Labs/jotbit-labs.github.io`. GitHub Pages deploys from branch `main`,
+folder `/ (root)`.
 
 ## Search engines
 
-After the first deploy:
-
-1. Google Search Console (https://search.google.com/search-console): add the URL-prefix property
-   `https://jotbit-labs.github.io/`, verify it with the HTML file method (put the downloaded
-   `google….html` file in the repo root and push), then submit `sitemap.xml` and use
-   "Request indexing" on the home page.
+1. Google Search Console (https://search.google.com/search-console): the URL-prefix property
+   `https://jotbit-labs.github.io/` is verified with the `google….html` file in the repository root
+   (keep it there). Submit `sitemap.xml` and use "Request indexing" on `/` and `/download/`.
 2. Bing Webmaster Tools (https://www.bing.com/webmasters): import the site from Search Console.
    Bing also feeds DuckDuckGo and Yahoo.
-3. When the page changes a lot, update `<lastmod>` in `sitemap.xml`.
-
-If a custom domain is added later, change every `https://jotbit-labs.github.io/` in `index.html`,
-`robots.txt` and `sitemap.xml` to the new address.
+3. When a page changes a lot, update its `<lastmod>` in `sitemap.xml`.
 
 ## License
 

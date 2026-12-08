@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Base path of the app (set by `flutter build web --base-href /board/`, scripts/build_site.sh). Must start and end with "/". -->
+  <base href="/board/">
+
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <title>Jotbit: Jot down tasks, organize priorities, and track habits.</title>
+  <meta name="description" content="Jotbit puts a week planner, a to-do list and a habit tracker on one simple board. Plan your day in 30 minute slots. Download Jotbit for Mac.">
+  <link rel="canonical" href="https://jotbit-labs.github.io/board/">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#f0f2f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1014" media="(prefers-color-scheme: dark)">
+  <meta name="application-name" content="Jotbit">
+
+  <!-- Installed app (iOS home screen, PWA). -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Jotbit">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Icons: SVG for browsers, 48 px PNG for search results, Flutter's favicon as fallback. -->
+  <link rel="icon" href="/download/assets/jotbit-logo.svg" type="image/svg+xml">
+  <link rel="icon" href="/download/assets/jotbit-favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+
+  <!-- Link previews (WhatsApp, LinkedIn, Slack, X, Facebook). -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jotbit">
+  <meta property="og:title" content="Jotbit: Jot down tasks, organize priorities, and track habits.">
+  <meta property="og:description" content="A week planner, a to-do list and a habit tracker on one simple board.">
+  <meta property="og:url" content="https://jotbit-labs.github.io/board/">
+  <meta property="og:image" content="https://jotbit-labs.github.io/download/assets/jotbit-social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jotbit logo and slogan next to the Jotbit board">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jotbit: Jot down tasks, organize priorities, and track habits.">
+  <meta name="twitter:description" content="A week planner, a to-do list and a habit tracker on one simple board.">
+  <meta name="twitter:image" content="https://jotbit-labs.github.io/download/assets/jotbit-social-card.png">
+
+  <!-- Tells search engines the site is called "Jotbit" and who makes it. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://jotbit-labs.github.io/#website",
+        "name": "Jotbit",
+        "alternateName": ["Jotbit app", "Jotbit Labs"],
+        "url": "https://jotbit-labs.github.io/",
+        "publisher": { "@id": "https://jotbit-labs.github.io/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://jotbit-labs.github.io/#organization",
+        "name": "Jotbit Labs",
+        "url": "https://jotbit-labs.github.io/",
+        "logo": "https://jotbit-labs.github.io/download/assets/jotbit-logo-512.png",
+        "sameAs": ["https://github.com/Jotbit-Labs"]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Background while the app loads (the app's own light and dark colours). -->
+  <style>
+    html, body { background: #0b1014; color: #f4f7f9; }
+    @media (prefers-color-scheme: light) { html, body { background: #f0f2f5; color: #111b21; } }
+    noscript p { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 36rem; margin: 64px auto; padding: 0 16px; text-align: center; }
+    noscript a { color: #1daa61; }
+  </style>
+</head>
+<body>
+  <noscript>
+    <p>Jotbit runs in your browser and needs JavaScript; turn it on, or <a href="/download/">download Jotbit for Mac</a>.</p>
+  </noscript>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

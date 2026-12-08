@@ -2,13 +2,13 @@
 // No cookies, no tracking, no external requests.
 
 // Download targets. When a platform goes live, set available: true and fill in url.
-//   mac:     GitHub release asset named Jotbit.dmg (jotbit-mac/scripts/package_dmg.sh)
+//   mac:     asset named Jotbit.dmg on the latest release of this repository (jotbit-labs.github.io)
 //   android: https://play.google.com/store/apps/details?id=<application id>
 //   ios:     https://apps.apple.com/app/id<numeric app id>
 const DOWNLOADS = {
   mac: {
     available: true,
-    url: 'https://github.com/Jotbit-Labs/jotbit-mac/releases/latest/download/Jotbit.dmg',
+    url: 'https://github.com/Jotbit-Labs/jotbit-labs.github.io/releases/latest/download/Jotbit.dmg',
     label: 'Download',
   },
   windows: { available: false, url: '', label: 'Download for Windows' },
